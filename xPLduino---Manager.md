@@ -25,8 +25,8 @@ Pour installer Linux Mint 13 sur un PC Windows, il est nécessaire d'installer u
  - Dans un terminal, lancer : 
       - sudo apt-get update
       - sudo apt-get install monodevelop  
-      - sudo apt-get install gtk-sharp3
-      - sudo apt-get install mono-complete
+      - sudo apt-get install gtk-sharp3 (si la ligne du dessus ne fonctionne pas)
+      - sudo apt-get install mono-complete (si la ligne du dessus ne fonctionne pas)
 
  - Télécharger l'application xplduino-Manager [Application xplduino Manager](https://github.com/TheGrumpy/xPLduinoProject/archive/master.zip) 
 
